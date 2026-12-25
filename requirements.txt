@@ -1,0 +1,12 @@
+﻿streamlit==1.68.0
+Pillow==13.0.0
+PyMuPDF==2.3
+pytesseract==0.3.13
+rank-bm25==0.2.2
+numpy==2.5.5
+sentence-transformers==4.1.0
+torch==2.16.0
+transformers==4.57.3
+scikit-learn==1.10.0
+
+reportlab==5.1.3
